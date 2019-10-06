@@ -11,6 +11,7 @@
 * [Go the Fuck Home - Engineering Work-Life Balance](https://www.youtube.com/watch?v=YBoS-svKdgs) by Pam Selle
 * [How to Avoid Burnout](https://medium.com/reboot-leadership-resiliency/how-to-avoid-burnout-9690601852d8) by Allison Schultz
 * [Karōjisatsu](http://itrevolution.com/karojisatsu/) by John Willis
+* [What we're learning about burnout and how DevOps can help](https://www.slideshare.net/kmugrage/what-were-learning-about-burnout-and-how-devops-can-help) by Ken Mugrage
 
 
 ## General tech mental health resources
