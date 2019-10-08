@@ -1,7 +1,7 @@
-## Burnout-specific
+## Burnout-specific resources
 * [Avoiding Burnout](https://github.com/dmanners/avoiding-burnout/blob/master/Avoiding%20Burnout.pdf) by David Manners
 * [Avoiding Burnout, and other essentials of Open Source Self-Care](https://av.tib.eu/media/31656) by Kathleen Danielson
-* [Burnout Basics – Symptoms, Effects, Prevalence and the Five Main Causes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6139917/)
+* [Burnout Basics – Symptoms, Effects, Prevalence and the Five Main Causes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6139917/) by Dike Drummond, MD
 * [Burnout and Ops](https://www.usenix.org/conference/lisa14/conference-program/presentation/lehtonen) by Lars Lehtonen
 * <https://burnout.io>
 * [Burnout Syndrome](https://www.slideshare.net/krishnameera999/seminar-burnout-syndrome) by Umadevi K.
